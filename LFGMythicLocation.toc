@@ -1,0 +1,7 @@
+## Interface: 120005
+## Title: LFGMythicLocation
+## Notes: Instantly displays the dungeon name, key level, and group leader in chat upon accepting a Mythic+ invitation.
+## Author: Katzenhirn
+## Version: 1.1
+
+LFGMythicLocation.lua
